@@ -76,6 +76,7 @@ Voice input uses browser-based speech recognition through Streamlit Mic Recorder
 
 AwaazSaathi is a prototype. Scheme information is provided for awareness and educational purposes. Users should verify eligibility, documents and application procedures through official government portals.
 
-## 👩‍💻 Developed By
+👩‍💻 Developed By
+Puja Shingne
 
-AwaazSaathi Project Team
+BCA Third Year | Artificial Intelligence & Machine Learning
