@@ -1,0 +1,21 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local database
+*.db
+
+# Environment variables
+.env
+
+# Operating system
+.DS_Store
+Thumbs.db

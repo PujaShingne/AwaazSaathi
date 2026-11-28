@@ -1,0 +1,106 @@
+
+[
+  {
+    "id": 1,
+    "name": "PM-KISAN",
+    "category": "Farmers",
+    "description": "Financial support scheme for eligible farmer families.",
+    "benefit": "Eligible farmer families receive Rs. 6000 per year in three instalments.",
+    "eligibility": [
+      "Eligible landholding farmer family",
+      "Subject to official exclusion rules"
+    ],
+    "documents": [
+      "Aadhaar card",
+      "Land ownership records",
+      "Bank account details"
+    ],
+    "application": "Visit the official PM-KISAN portal or a Common Service Centre.",
+    "official_url": "https://pmkisan.gov.in",
+    "translations": {
+      "Marathi": {
+        "name": "प्रधानमंत्री किसान सन्मान निधी (PM-KISAN)",
+        "description": "पात्र शेतकरी कुटुंबांना आर्थिक मदत देणारी सरकारी योजना.",
+        "benefit": "पात्र शेतकरी कुटुंबांना दरवर्षी ६,००० रुपये तीन हप्त्यांमध्ये मिळतात.",
+        "eligibility": [
+          "पात्र जमीनधारक शेतकरी कुटुंब",
+          "सरकारच्या अधिकृत अपात्रता नियमांच्या अधीन"
+        ],
+        "documents": [
+          "आधार कार्ड",
+          "जमिनीच्या मालकीची कागदपत्रे",
+          "बँक खात्याची माहिती"
+        ],
+        "application": "अर्ज करण्यासाठी अधिकृत PM-KISAN वेबसाइटला भेट द्या किंवा जवळच्या कॉमन सर्व्हिस सेंटरमध्ये जा."
+      },
+      "Hindi": {
+        "name": "प्रधानमंत्री किसान सम्मान निधि (PM-KISAN)",
+        "description": "पात्र किसान परिवारों को आर्थिक सहायता देने वाली सरकारी योजना।",
+        "benefit": "पात्र किसान परिवारों को हर साल 6,000 रुपये तीन किस्तों में मिलते हैं।",
+        "eligibility": [
+          "पात्र भूमि धारक किसान परिवार",
+          "सरकार के आधिकारिक अपात्रता नियम लागू होंगे"
+        ],
+        "documents": [
+          "आधार कार्ड",
+          "भूमि के स्वामित्व के दस्तावेज",
+          "बैंक खाते की जानकारी"
+        ],
+        "application": "आवेदन करने के लिए आधिकारिक PM-KISAN वेबसाइट पर जाएं या नजदीकी कॉमन सर्विस सेंटर में संपर्क करें।"
+      }
+    }
+  },
+  {
+    "id": 2,
+    "name": "Pradhan Mantri Ujjwala Yojana",
+    "category": "Women",
+    "description": "A scheme supporting eligible women from poor households with LPG connections.",
+    "benefit": "Eligible applicants can receive an LPG connection under scheme rules.",
+    "eligibility": [
+      "Adult woman from an eligible household",
+      "Household must meet scheme eligibility conditions"
+    ],
+    "documents": [
+      "Aadhaar card",
+      "Address proof, if required",
+      "Ration card or eligible household details",
+      "Bank account details"
+    ],
+    "application": "Apply through an LPG distributor using the official application process.",
+    "official_url": "https://www.pmuy.gov.in",
+    "translations": {
+      "Marathi": {
+        "name": "प्रधानमंत्री उज्ज्वला योजना",
+        "description": "पात्र गरीब कुटुंबातील महिलांना LPG गॅस जोडणी मिळवून देण्यासाठी ही योजना आहे.",
+        "benefit": "योजनेच्या नियमांनुसार पात्र महिलांना LPG गॅस जोडणी मिळू शकते.",
+        "eligibility": [
+          "पात्र कुटुंबातील प्रौढ महिला",
+          "कुटुंबाने योजनेच्या अधिकृत पात्रता अटी पूर्ण करणे आवश्यक आहे"
+        ],
+        "documents": [
+          "आधार कार्ड",
+          "आवश्यक असल्यास पत्त्याचा पुरावा",
+          "रेशन कार्ड किंवा पात्र कुटुंबाची माहिती",
+          "बँक खात्याची माहिती"
+        ],
+        "application": "अर्ज करण्यासाठी जवळच्या LPG गॅस वितरकाकडे अधिकृत अर्ज प्रक्रिया पूर्ण करा."
+      },
+      "Hindi": {
+        "name": "प्रधानमंत्री उज्ज्वला योजना",
+        "description": "यह योजना पात्र गरीब परिवारों की महिलाओं को LPG गैस कनेक्शन उपलब्ध कराने में सहायता करती है।",
+        "benefit": "योजना के नियमों के अनुसार पात्र महिलाओं को LPG गैस कनेक्शन मिल सकता है।",
+        "eligibility": [
+          "पात्र परिवार की वयस्क महिला",
+          "परिवार को योजना की आधिकारिक पात्रता शर्तें पूरी करनी होंगी"
+        ],
+        "documents": [
+          "आधार कार्ड",
+          "आवश्यक होने पर पते का प्रमाण",
+          "राशन कार्ड या पात्र परिवार की जानकारी",
+          "बैंक खाते की जानकारी"
+        ],
+        "application": "आवेदन करने के लिए नजदीकी LPG वितरक से संपर्क करें और आधिकारिक आवेदन प्रक्रिया पूरी करें।"
+      }
+    }
+  }
+]
