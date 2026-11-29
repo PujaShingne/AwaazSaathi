@@ -117,4 +117,4 @@ AwaazSaathi is a prototype. Scheme information is provided for awareness and edu
 
 **Puja Shingne**
 
-BCA Third Year | Artificial Intelligence & Machine Learning Artificial Intelligence & Machine Learning
+BCA Third Year | Artificial Intelligence & Machine Learning 
